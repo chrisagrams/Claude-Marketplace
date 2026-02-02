@@ -1,0 +1,14 @@
+{
+  "name": "software-development",
+  "description": "A set of skills for Claude to assist with various development tasks to my liking.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Chris Grams"
+  },
+  "mcpServers": {
+    "shadcn": {
+      "command": "npx",
+      "args": ["shadcn@latest", "mcp"]
+    }
+  }
+}

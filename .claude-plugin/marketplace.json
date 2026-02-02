@@ -1,0 +1,16 @@
+{
+  "name": "grams-marketplace",
+  "owner": {
+    "name": "Chris Grams"
+  },
+  "metadata": {
+    "description": "A collection of Claude Code plugins."
+  },
+  "plugins": [
+    {
+      "name": "software-development",
+      "source": "./plugins/software-development",
+      "description": "A set of skills for Claude to assist with various development tasks"
+    }
+  ]
+}
