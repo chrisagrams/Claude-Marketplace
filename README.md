@@ -7,7 +7,7 @@ A collection of Claude Code plugins for development workflows.
 Add the marketplace:
 
 ```
-/plugin marketplace add chrisgrams/Claude-Marketplace
+/plugin marketplace add chrisagrams/Claude-Marketplace
 ```
 
 ## Plugins
